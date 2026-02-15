@@ -1,0 +1,24 @@
+{
+  "name": "v",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest",
+    "start": "nodemon"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bitwise": "^2.2.1",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "method-override": "^3.0.0",
+    "mongoose": "^8.18.0"
+  },
+  "devDependencies": {
+    "jest": "^30.1.1",
+    "nodemon": "^3.1.10"
+  }
+}
